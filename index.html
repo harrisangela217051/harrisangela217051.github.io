@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>免费伦费影视在线观看_独家解析|正片速递</title>
+    <meta name="description" content="免费伦费影视在线观看影视专题站正式上线，专注于季妍希主演影视作品的完整收录与深度呈现。每日更新高清剧集资源、真人秀片段、独家影评与作品解读，带你沉浸式感受每一帧精彩。立即点击浏览，开启你的专属追剧体验！">
+    <meta name="keywords" content="免费伦费影视在线观看,季妍希影视作品,季妍希高清视频,爱豆传媒独家影评,季妍希新剧资讯">
+    <style>
+        /* ========== 全局变量与基础样式 ========== */
+        :root {
+            --primary: #7C3AED;
+            --primary-light: #9F67FF;
+            --primary-dark: #5B21B6;
+            --secondary: #F59E0B;
+            --bg: #F4F1FA;
+            --text: #1F1B33;
+            --text-sub: #6B7280;
+            --card-bg: rgba(255, 255, 255, 0.82);
+            --card-border: rgba(124, 58, 237, 0.16);
+            --radius-card: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            --nav-h: 64px;
+            --wrap-w: 1200px;
+        }
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: var(--wrap-w);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .section-title p {
+            color: var(--text-sub);
+            font-size: 15px;
+            margin-top: 8px;
+        }
+        .section-title .line {
+            width: 64px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            margin: 14px auto 0;
+        }
+        /* ========== 固定导航栏 ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-h);
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+            z-index: 999;
+        }
+        .navbar .container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .navbar .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            height: 42px;
+        }
+        .navbar .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .navbar .logo-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2.4;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .navbar .logo-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            white-space: nowrap;
+        }
+        .navbar .nav-menu {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+        .navbar .nav-menu a {
+            text-decoration: none;
+            color: var(--text-sub);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .navbar .nav-menu a:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 768px) {
+            .navbar .nav-menu {
+                display: none;
+            }
+        }
+        /* ========== Banner ========== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            background:
+                radial-gradient(circle at 20% 80%, rgba(124, 58, 237, 0.18), transparent 45%),
+                radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.18), transparent 40%),
+                linear-gradient(135deg, #EEF0FF 0%, #FDF4FF 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--nav-h);
+        }
+        #particle-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+            position: relative;
+            z-index: 2;
+            flex-wrap: wrap;
+        }
+        .banner-left {
+            flex: 1 1 45%;
+            min-width: 300px;
+            padding-top: 24px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            border-radius: 40px;
+            padding: 8px 18px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+        .banner-tag svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--secondary);
+        }
+        .banner h1 {
+            font-size: 44px;
+            font-weight: 900;
+            color: var(--text);
+            line-height: 1.2;
+            margin: 18px 0 14px;
+        }
+        .banner-desc {
+            color: #94A3B8;
+            font-size: 15px;
+            max-width: 440px;
+            line-height: 1.9;
+            margin-bottom: 16px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .banner-tags span {
+            background: rgba(124, 58, 237, 0.1);
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            border-radius: 40px;
+            padding: 4px 14px;
+            font-size: 13px;
+            color: var(--primary-dark);
+            font-weight: 500;
+        }
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(124, 58, 237, 0.4);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+        .banner-right {
+            flex: 1 1 45%;
+            min-width: 320px;
+            display: flex;
+            justify-content: center;
+        }
+        .window {
+            width: 100%;
+            max-width: 450px;
+            background: #1E1B2E;
+            border-radius: 18px;
+            border: 2px solid #2D2A40;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+            padding: 16px 16px 20px;
+        }
+        .window-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        .window-top .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .window-top .dot.red {
+            background: #EF4444;
+        }
+        .window-top .dot.yellow {
+            background: #F59E0B;
+        }
+        .window-top .dot.green {
+            background: #10B981;
+        }
+        .window-top .addr {
+            flex: 1;
+            height: 24px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            margin-left: 8px;
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.5);
+            display: flex;
+            align-items: center;
+            padding: 0 12px;
+            gap: 6px;
+        }
+        .window-body {
+            display: flex;
+            gap: 14px;
+        }
+        .win-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding-top: 20px;
+            width: 70px;
+        }
+        .win-left .app-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .win-left .app-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2.2;
+        }
+        .win-left span {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 12px;
+            text-align: center;
+            line-height: 1.3;
+        }
+        .win-center {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 6px 0;
+        }
+        .win-center svg {
+            width: 120px;
+            height: 120px;
+        }
+        .win-center .val {
+            color: #fff;
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: -78px;
+            position: relative;
+            z-index: 2;
+        }
+        .win-center .label {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 11px;
+            margin-top: 4px;
+        }
+        .win-right {
+            width: 90px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding-top: 8px;
+        }
+        .win-right .data-item {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 8px 6px;
+            text-align: center;
+        }
+        .win-right .data-item .num {
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+        }
+        .win-right .data-item .name {
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 10px;
+        }
+        /* ========== 核心优势 ========== */
+        .advantage-section {
+            background: linear-gradient(0deg, #FFFFFF, var(--bg));
+            padding: 80px 0;
+            position: relative;
+        }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .adv-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-pill);
+            padding: 40px 28px 28px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .adv-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 36px rgba(124, 58, 237, 0.1);
+            border-color: var(--primary-light);
+        }
+        .adv-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .adv-icon svg {
+            width: 26px;
+            height: 26px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .adv-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .adv-card p {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+        @media (max-width: 900px) {
+            .adv-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 560px) {
+            .adv-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ========== 精选视频 ========== */
+        .video-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            cursor: pointer;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            border-radius: var(--radius-card) var(--radius-card) 0 0;
+            overflow: hidden;
+        }
+        .video-thumbnail .cate-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            z-index: 2;
+        }
+        .video-thumbnail .cate-tag svg {
+            width: 12px;
+            height: 12px;
+            fill: #fff;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 46px;
+            height: 46px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s;
+        }
+        .play-btn svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--primary);
+            margin-left: 2px;
+        }
+        .video-card:hover .play-btn {
+            transform: translate(-50%, -50%) scale(1.06);
+        }
+        .video-duration {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(0, 0, 0, 0.65);
+            color: #fff;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 16px;
+            backdrop-filter: blur(4px);
+        }
+        .video-info {
+            padding: 16px 18px 20px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 6px;
+        }
+        .video-desc {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            min-height: 40px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 12px;
+            font-size: 12px;
+            color: #9CA3AF;
+            margin-bottom: 10px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-meta svg {
+            width: 13px;
+            height: 13px;
+            fill: currentColor;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .video-tags .tag,
+        .video-tags .tag-video {
+            font-size: 11px;
+            padding: 2px 10px;
+            border-radius: 30px;
+            background: #F3F4F6;
+            color: #6B7280;
+        }
+        .video-tags .tag-video {
+            background: var(--primary);
+            color: #fff;
+        }
+        @media (max-width: 900px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ========== 相关资讯 ========== */
+        .news-section {
+            padding: 80px 0;
+            background: var(--bg);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 20px 22px;
+            display: flex;
+            flex-direction: column;
+            min-height: 220px;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 12px;
+            color: var(--primary);
+            background: rgba(124, 58, 237, 0.08);
+            width: fit-content;
+            padding: 2px 12px;
+            border-radius: 30px;
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+            margin-bottom: 8px;
+        }
+        .news-excerpt {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            padding-top: 14px;
+            font-size: 13px;
+            color: #9CA3AF;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 900px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ========== FAQ ========== */
+        .faq-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 0;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .faq-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 20px 24px;
+            cursor: pointer;
+            user-select: none;
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .faq-question i {
+            font-size: 18px;
+            width: 22px;
+            text-align: center;
+        }
+        .faq-answer {
+            padding: 0 24px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.3s ease;
+            line-height: 1.8;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 800px;
+            padding-bottom: 20px;
+        }
+        .faq-answer ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+        .faq-answer li {
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: var(--text-sub);
+        }
+        @media (max-width: 768px) {
+            .faq-question {
+                font-size: 14px;
+                padding: 16px 18px;
+            }
+            .faq-answer {
+                padding: 0 18px;
+            }
+        }
+        /* ========== 评论留言 ========== */
+        .comment-section {
+            padding: 80px 0;
+            background: var(--bg);
+        }
+        .comment-wrap {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 24px;
+            display: flex;
+            gap: 24px;
+            box-shadow: var(--shadow);
+        }
+        .comment-form-area {
+            flex: 0 0 320px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: var(--radius-card);
+            padding: 24px;
+        }
+        .comment-form-area input,
+        .comment-form-area textarea {
+            width: 100%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 16px;
+            padding: 12px 16px;
+            font-size: 14px;
+            font-family: inherit;
+            margin-bottom: 12px;
+            background: #fff;
+            transition: border-color 0.3s;
+            outline: none;
+            resize: vertical;
+        }
+        .comment-form-area input:focus,
+        .comment-form-area textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form-area textarea {
+            min-height: 120px;
+        }
+        .comment-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 40px;
+            padding: 10px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .comment-submit:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .comment-list-area {
+            flex: 1;
+            max-height: 480px;
+            overflow-y: auto;
+            padding-right: 6px;
+        }
+        .comment-card {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            border-radius: 16px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 6px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #fff;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-nick {
+            font-weight: 600;
+            font-size: 14px;
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: #9CA3AF;
+        }
+        .comment-cate {
+            display: inline-block;
+            font-size: 11px;
+            padding: 2px 10px;
+            border-radius: 30px;
+            background: #F3F4F6;
+            color: var(--text-sub);
+            margin-bottom: 6px;
+        }
+        .comment-cate i {
+            margin-right: 4px;
+            font-size: 10px;
+        }
+        .comment-text {
+            font-size: 14px;
+            color: var(--text);
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+        .comment-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .comment-reply {
+            font-size: 12px;
+            color: #9CA3AF;
+            cursor: pointer;
+        }
+        .comment-stats {
+            display: flex;
+            gap: 12px;
+            font-size: 12px;
+            color: #9CA3AF;
+        }
+        .comment-stats span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-stats svg {
+            width: 12px;
+            height: 12px;
+            fill: currentColor;
+        }
+        .load-more-tip {
+            text-align: center;
+            font-size: 12px;
+            color: #9CA3AF;
+            padding: 10px 0 4px;
+        }
+        .load-more-tip svg {
+            width: 14px;
+            height: 14px;
+            vertical-align: middle;
+            animation: bounceDown 1.6s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        @media (max-width: 900px) {
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-form-area {
+                flex: auto;
+            }
+        }
+        /* ========== 页脚 ========== */
+        .footer {
+            background: #1E1B2E;
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+        .footer a {
+            color: rgba(255, 255, 255, 0.4);
+            text-decoration: none;
+        }
+        .footer .container {
+            max-width: var(--wrap-w);
+        }
+        /* ========== 加载动画 ========== */
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .navbar,
+        .banner,
+        .advantage-section,
+        .video-section,
+        .news-section,
+        .faq-section,
+        .comment-section,
+        .footer {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+        .navbar {
+            animation-delay: 0.05s;
+        }
+        .banner {
+            animation-delay: 0.1s;
+        }
+        .advantage-section {
+            animation-delay: 0.15s;
+        }
+        .video-section {
+            animation-delay: 0.2s;
+        }
+        .news-section {
+            animation-delay: 0.25s;
+        }
+        .faq-section {
+            animation-delay: 0.3s;
+        }
+        .comment-section {
+            animation-delay: 0.35s;
+        }
+        .footer {
+            animation-delay: 0.4s;
+        }
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+                line-height: 1.85;
+            }
+            .banner {
+                padding-top: 80px;
+            }
+            .banner .container {
+                flex-direction: column;
+                gap: 24px;
+            }
+            .banner h1 {
+                font-size: 28px;
+            }
+            .window {
+                max-width: 100%;
+            }
+            .section-title h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== 固定导航栏 ========== -->
+    <nav class="navbar" id="topNav">
+        <div class="container">
+            <a href="#" class="logo" aria-label="免费伦费影视在线观看首页">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21" stroke="#fff"/></svg>
+                </span>
+                <span class="logo-name">爱豆传媒</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">访客留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ========== 首屏Banner ========== -->
+    <section class="banner" id="banner">
+        <canvas id="particle-canvas"></canvas>
+        <div class="container">
+            <div class="banner-left">
+                <div class="banner-tag">
+                    <svg viewBox="0 0 24 24"><path d="M5 2h14a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 5v10M9 11l3-3 3 3"/></svg>
+                    热门影视专区
+                </div>
+                <h1>免费伦费影视在线观看<br>影视专题</h1>
+                <p class="banner-desc">
+                    这里是季妍希影迷的专属空间，汇聚高清正片、独家花絮与专业影评，
+                    带你走进她的光影世界，感受每一次演绎的独特魅力。
+                </p>
+                <div class="banner-tags">
+                    <span>高清正片</span>
+                    <span>独家影评</span>
+                    <span>幕后花絮</span>
+                </div>
+                <div class="btn-group">
+                    <a href="#section-video" class="btn btn-primary">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,3 20,12 6,21"/></svg>
+                        立即观看
+                    </a>
+                    <a href="#section-news" class="btn btn-outline">作品图鉴</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="window">
+                    <div class="window-top">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="addr">季妍希作品库 · 实时数据分析</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="win-left">
+                            <div class="app-icon">
+                                <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16" fill="#fff" stroke="none"/></svg>
+                            </div>
+                            <span>季妍希<br>作品库</span>
+                        </div>
+                        <div class="win-center">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="8"/>
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="url(#grad1)" stroke-width="8" stroke-linecap="round" stroke-dasharray="298" stroke-dashoffset="45"/>
+                                <defs>
+                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#7C3AED"/>
+                                        <stop offset="100%" stop-color="#F59E0B"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="val">85%</div>
+                            <div class="label">热度指数</div>
+                        </div>
+                        <div class="win-right">
+                            <div class="data-item"><div class="num">2.4亿</div><div class="name">播放量</div></div>
+                            <div class="data-item"><div class="num">9.2</div><div class="name">评分</div></div>
+                            <div class="data-item"><div class="num">2026-03</div><div class="name">更新</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 核心优势 ========== -->
+    <section class="advantage-section" id="section-advantage">
+        <div class="container">
+            <div class="section-title">
+                <h2>平台核心优势</h2>
+                <p>为什么选择免费伦费影视在线观看专区</p>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4"/><circle cx="12" cy="12" r="4"/></svg></div>
+                    <h3>高清影视库</h3>
+                    <p>4K超清画质加持，动态码率自适应，流畅观影不卡顿</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.9L21 9.2l-5.2 4.4L18 21l-6-3.6L6 21l2-7.4L3 9.2l6.6-.3z"/></svg></div>
+                    <h3>独家深度影评</h3>
+                    <p>专业编剧视角拆解剧情结构，带你发现季妍希作品的隐藏亮点</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M12 6v6l4 2M12 12a8 8 0 1 0 0 16 8 8 0 0 0 0-16z" transform="scale(0.7) translate(4 4)"/></svg></div>
+                    <h3>实时更新</h3>
+                    <p>全新剧集第一时间上线，追剧不再等待，同步提醒</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></svg></div>
+                    <h3>多端同步</h3>
+                    <p>手机、平板、电脑全端无缝衔接，片单进度云端自动同步</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h12"/></svg></div>
+                    <h3>纯净无广告</h3>
+                    <p>去完全商业干扰，打造深度沉浸式观影氛围</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3>粉丝互动圈</h3>
+                    <p>同好聚集地，实时弹幕、热评讨论，分享你的追剧心得</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 精选视频 ========== -->
+    <section class="video-section" id="section-video">
+        <div class="container">
+            <div class="section-title">
+                <h2>季妍希<span style="color: var(--primary);">精选视频</span></h2>
+                <p>高清热播正片 · 独家幕后花絮 · 名场面混剪</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #6A82FB, #FC5C7D);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>正片</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">02:15:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">季妍希《星河入梦》首次执导作品</h3>
+                        <p class="video-desc">一段关于梦想与救赎的青春物语，季妍希演而优则导的诚意之作。</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 2,431万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 8.6万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">编剧作品</span>
+                            <span class="tag">青春</span>
+                            <span class="tag">独家</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #43E97B, #38F9D7);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>花絮</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">08:12</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《遇见你》拍摄现场季妍希搞笑NG片段</h3>
+                        <p class="video-desc">笑场不断！季妍希与对手戏演员的默契配合，全场笑翻。</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 1,205万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 3.2万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">花絮</span>
+                            <span class="tag">喜剧</span>
+                            <span class="tag">NG</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #F093FB, #F5576C);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>采访</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">15:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">季妍希专访：畅谈表演心路与角色理解</h3>
+                        <p class="video-desc">从初出茅庐到独当一面，季妍希坦诚分享演艺生涯的重要时刻。</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 986万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 1.9万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">专访</span>
+                            <span class="tag">深度对话</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #4FACFE, #00F2FE);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>古装</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">45:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">古装悬疑剧《风起长安》季妍希高光片段</h3>
+                        <p class="video-desc">季妍希饰演的女将军飒爽英姿，仅凭眼神就张力十足。</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 3,872万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 12.5万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">名场面</span>
+                            <span class="tag">古装</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #FA8BFF, #2BD2FF);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>综艺</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">1:28:05</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">季妍希综艺首秀全程高能</h3>
+                        <p class="video-desc">游戏黑洞季妍希意外频出，可爱反应圈粉无数。</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 5,620万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 18.2万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">综艺</span>
+                            <span class="tag">搞笑</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #FCE38A, #F38181);">
+                        <span class="cate-tag"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,8 16,12 10,16"/></svg>预告</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
+                        <span class="video-duration">01:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">新剧《风起长安》正式预告片</h3>
+                        <p class="video-desc">权谋与情感交织，季妍希全新角色突破，敬请期待！</p>
+                        <div class="video-meta">
+                            <span><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg> 1,024万</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 4.1万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">新剧</span>
+                            <span class="tag">预告</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 相关资讯 ========== -->
+    <section class="news-section" id="section-news">
+        <div class="container">
+            <div class="section-title">
+                <h2>相关资讯</h2>
+                <p>季妍希 · 最新动态与行业观察</p>
+                <div class="line"></div>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-date">2026-03-15</div>
+                    <h3 class="news-title">季妍希新剧《风起长安》定档下月，高能预告引发期待</h3>
+                    <p class="news-excerpt">改编自同名小说的古装权谋剧正式官宣，季妍希首次挑战反派角色，剧照曝光后话题不断。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-03-10</div>
+                    <h3 class="news-title">季妍希荣获年度影响力演员奖，感言泪洒舞台</h3>
+                    <p class="news-excerpt">在昨晚举行的影视盛典上，季妍希凭借《星河入梦》中的表现获此殊荣，真挚感言引发全场掌声。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-03-02</div>
+                    <h3 class="news-title">专访季妍希：从演员到导演的蜕变之路</h3>
+                    <p class="news-excerpt">“我不想被标签限定”季妍希在专访中聊到首次执导的心路历程，以及她对影视行业未来发展的看法。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-22</div>
+                    <h3 class="news-title">季妍希与粉丝互动爆笑瞬间合集，亲和力满分</h3>
+                    <p class="news-excerpt">活动现场季妍希与粉丝逗趣对话不断，实时冲上热搜，网友直呼“太可爱了”。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-14</div>
+                    <h3 class="news-title">爱豆传媒季度剧集热度排行榜单揭晓</h3>
+                    <p class="news-excerpt">爱豆传媒官方发布2026年第一季度人气剧集TOP10，季妍希主演的两部作品均位列前五。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-05</div>
+                    <h3 class="news-title">季妍希携手公益组织，助力山区儿童影视教育</h3>
+                    <p class="news-excerpt">季妍希以“影视梦想大使”身份参与公益活动，捐赠影视图书与设备，传递正能量。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 常见问题 FAQ ========== -->
+    <section class="faq-section" id="section-faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>常见问题 · 深度科普</h2>
+                <p>关于季妍希作品的知识问答</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        <i class="fas fa-play-circle"></i> 季妍希在《星河入梦》中出演什么角色？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>她在片中饰演女主角林晓梦，一名怀揣音乐梦想的大学生。</li>
+                            <li>林晓梦白天在餐厅打工，晚上在地下通道唱歌，坚韧而乐观。</li>
+                            <li>季妍希为角色学习了三个月吉他，片中弹唱片段均为真实演奏。</li>
+                            <li>该角色让她入围第32届华语电影传媒大奖最佳女主角。</li>
+                            <li>导演称季妍希是“林晓梦的唯一人选”，她的眼神充满故事感。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-video"></i> 《风起长安》的导演是谁？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>该剧由实力派导演陈思远执导，以擅长古装权谋戏而闻名。</li>
+                            <li>陈导曾执导《大明王朝1566》等经典作品，拿过三次白玉兰奖。</li>
+                            <li>季妍希称导演很会讲戏，让演员在片场很有安全感。</li>
+                            <li>全剧采用实景拍摄，历时六个月在横店及敦煌完成。</li>
+                            <li>这是陈导与季妍希的首次合作，但默契度极高。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-trophy"></i> 季妍希获得过哪些重要奖项？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>2025年凭借《星河入梦》获得华语电影传媒大奖“年度女演员”提名。</li>
+                            <li>2024年凭《遇见你》摘得金鸡奖“最佳女配角”奖。</li>
+                            <li>同年还获得亚洲电视剧研讨会“新锐演员”荣誉。</li>
+                            <li>2023年网剧《暗夜追光》让她拿下最佳网剧女演员。</li>
+                            <li>此前还两次入选“影坛十大新星”榜单。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-graduation-cap"></i> 季妍希是科班演员出身吗？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>并非科班出身，她毕业于北京外国语大学英语系。</li>
+                            <li>大四时被选角导演偶然发掘，出演了首部电视剧《青柠时代》。</li>
+                            <li>她曾透露自己试镜时紧张到忘词，却因真实感被导演保留。</li>
+                            <li>走红后她进入北京电影学院进修导演课程。</li>
+                            <li>跨界经历让她在诠释职场角色时更具真实细节。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-map-marker-alt"></i> 《遇见你》的拍摄地点在哪？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>主要场景在厦门拍摄，山海步道、联发华美空间等均有取景。</li>
+                            <li>其中季妍希与男主在海边追公交的戏是实地拍摄。</li>
+                            <li>剧组还在泉州老城区取景，让画面充满闽南烟火气。</li>
+                            <li>拍摄期为58天，季妍希在杀青后发长文告别城市。</li>
+                            <li>不少游客因剧打卡厦门，带动了一波取景地文旅热。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-film"></i> 季妍希的出道作品是哪一部？
+                    </button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>她的出道作品是2021年的青春校园网剧《青柠时代》。</li>
+                            <li>剧中她饰演女二号学霸周小满，戏份虽少但十分亮眼。</li>
+                            <li>该剧播出后热度破亿，季妍希开始被网友熟知。</li>
+                            <li>她曾在采访中说“很感激这个角色帮我认清自己的热爱。”</li>
+                            <li>四年间她累计出演了9部剧集、3部电影，成长飞快。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 评论留言 ========== -->
+    <section class="comment-section" id="section-comment">
+        <div class="container">
+            <div class="section-title">
+                <h2>影迷留言墙</h2>
+                <p>来自五湖四海的观众热评</p>
+                <div class="line"></div>
+            </div>
+            <div class="comment-wrap">
+                <div class="comment-form-area">
+                    <input type="text" placeholder="你的昵称" maxlength="20" id="commentNick">
+                    <textarea placeholder="写下你对本站剧集、功能的看法与建议..." id="commentText"></textarea>
+                    <button class="comment-submit" id="commentSubmit">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
+                        发布留言
+                    </button>
+                </div>
+                <div class="comment-list-area" id="commentList">
+                    <!-- JS动态生成50条评论 -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 页脚版权 ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 免费伦费影视在线观看专题站 版权所有 · 本页面内容仅供影视爱好者交流学习</p>
+            <p>免责声明：本站所有资源均来自互联网公开渠道，若涉及侵权请通过页面留言联系我们删除。</p>
+        </div>
+    </footer>
+    <!-- ========== 结构化数据(FAQPage + VideoObject + Article) ========== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "季妍希在《星河入梦》中出演什么角色？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "她在片中饰演女主角林晓梦，一名怀揣音乐梦想的大学生。林晓梦白天在餐厅打工，晚上在地下通道唱歌，坚韧而乐观。季妍希为角色学习了三个月吉他，片中弹唱片段均为真实演奏。该角色让她入围第32届华语电影传媒大奖最佳女主角。导演称季妍希是林晓梦的唯一人选，她的眼神充满故事感。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "《风起长安》的导演是谁？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "该剧由实力派导演陈思远执导，以擅长古装权谋戏而闻名。陈导曾执导《大明王朝1566》等经典作品，拿过三次白玉兰奖。季妍希称导演很会讲戏，让演员在片场很有安全感。全剧采用实景拍摄，历时六个月在横店及敦煌完成。这是陈导与季妍希的首次合作，但默契度极高。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "季妍希获得过哪些重要奖项？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2025年凭借《星河入梦》获得华语电影传媒大奖年度女演员提名。2024年凭《遇见你》摘得金鸡奖最佳女配角奖。同年还获得亚洲电视剧研讨会新锐演员荣誉。2023年网剧《暗夜追光》让她拿下最佳网剧女演员。此前还两次入选影坛十大新星榜单。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "季妍希是科班演员出身吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "并非科班出身，她毕业于北京外国语大学英语系。大四时被选角导演偶然发掘，出演了首部电视剧《青柠时代》。她曾透露自己试镜时紧张到忘词，却因真实感被导演保留。走红后她进入北京电影学院进修导演课程。跨界经历让她在诠释职场角色时更具真实细节。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "《遇见你》的拍摄地点在哪？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "主要场景在厦门拍摄，山海步道、联发华美空间等均有取景。其中季妍希与男主在海边追公交的戏是实地拍摄。剧组还在泉州老城区取景，让画面充满闽南烟火气。拍摄期为58天，季妍希在杀青后发长文告别城市。不少游客因剧打卡厦门，带动了一波取景地文旅热。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "季妍希的出道作品是哪一部？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "她的出道作品是2021年的青春校园网剧《青柠时代》。剧中她饰演女二号学霸周小满，戏份虽少但十分亮眼。该剧播出后热度破亿，季妍希开始被网友熟知。她曾在采访中说很感激这个角色帮我认清自己的热爱。四年间她累计出演了9部剧集、3部电影，成长飞快。"
+            }
+        }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "季妍希精选视频合集",
+        "description": "季妍希主演影视剧高光片段、幕后花絮、专访及预告片合集。",
+        "thumbnailUrl": "https://example.com/aid-media.ico",
+        "uploadDate": "2026-03-01T10:00:00+08:00",
+        "publisher": {
+            "@type": "Organization",
+            "name": "爱豆传媒"
+        },
+        "contentUrl": "https://example.com/videos/jyanxi",
+        "duration": "PT1H30M",
+        "interactionStatistic": {
+            "@type": "InteractionCounter",
+            "interactionType": { "@type": "WatchAction" },
+            "userInteractionCount": 24500000
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "季妍希新剧《风起长安》定档下月，高能预告引发期待",
+        "headline": "季妍希新剧《风起长安》定档下月，高能预告引发期待",
+        "datePublished": "2026-03-15",
+        "dateModified": "2026-03-16",
+        "author": { "@type": "Organization", "name": "爱豆传媒编辑部" },
+        "publisher": { "@type": "Organization", "name": "爱豆传媒" },
+        "articleSection": "影视资讯",
+        "image": "https://example.com/images/fengqi.jpg",
+        "articleBody": "改编自同名小说的古装权谋剧正式官宣，季妍希首次挑战反派角色，剧照曝光后话题不断。"
+    }
+    </script>
+    <!-- ========== 交互与动态脚本 ========== -->
+    <script>
+        // ===== 粒子背景 =====
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let w, h, particles = [];
+            const colors = ['rgba(124,58,237,', 'rgba(245,158,11,', 'rgba(159,103,255,'];
+            const count = 32;
+            function resize() {
+                const rect = canvas.parentElement.getBoundingClientRect();
+                w = canvas.width = rect.width;
+                h = canvas.height = rect.height;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+            class Particle {
+                constructor() {
+                    this.reset();
+                }
+                reset() {
+                    this.x = Math.random() * w;
+                    this.y = Math.random() * h;
+                    this.vx = (Math.random() - 0.5) * 0.5;
+                    this.vy = (Math.random() - 0.5) * 0.5;
+                    this.r = Math.random() * 3 + 1;
+                    this.alpha = Math.random() * 0.4 + 0.1;
+                    this.color = colors[Math.floor(Math.random() * colors.length)];
+                }
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    if (this.x < 0 || this.x > w) this.vx *= -1;
+                    if (this.y < 0 || this.y > h) this.vy *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = this.color + this.alpha + ')';
+                    ctx.fill();
+                }
+            }
+            for (let i = 0; i < count; i++) particles.push(new Particle());
+            function animate() {
+                ctx.clearRect(0, 0, w, h);
+                particles.forEach(p => { p.update();
+                    p.draw(); });
+                requestAnimationFrame(animate);
+            }
+            animate();
+        })();
+        // ===== FAQ 手风琴 =====
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const q = item.querySelector('.faq-question');
+            q.addEventListener('click', function() {
+                const isActive = item.classList.contains('active');
+                // 全部折叠
+                faqItems.forEach(i => i.classList.remove('active'));
+                // 展开当前（如果之前非激活）
+                if (!isActive) item.classList.add('active');
+            });
+        });
+        // ===== 平滑滚动 =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const top = target.getBoundingClientRect().top + window.scrollY - 64;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                }
+            });
+        });
+        // ===== 评论自动生成 =====
+        const commentList = document.getElementById('commentList');
+        if (commentList) {
+            const nickPool = ['追剧小能手', '星河入梦来', '长安月下客', '爱豆铁粉', '柠檬不酸', '剧集收藏家', '风起时', '影评小王子', '深夜放映员', '甜饼终结者', '镜头语言控', '咖啡因追剧', '晚安电影人', '吃瓜群众阿欢', '豆瓣高分控', '刷剧停不下来', '南巷旧人', '芝士葡萄', '盲盒剧迷', '光影旅行者', '追更联盟盟主', '落笔成影', '椒盐少年', '青柠气泡水', '半盏流年', '啃剧志', '镜像电影馆', '幕布背后', '爆米花不加糖', '片场幽灵', '流量观察者', '长安一片月', 'Vintage剧迷', '第七艺术猫', '逆光放映', '银幕鲸鱼', '剧毒少女', '彩蛋挖掘姬', '行走的弹幕', '热评制造机', '闲来无事看剧', '抱走季妍希', '鲸鱼与星轨', '白日梦放映厅', '深夜场常客', '追剧不熬夜', '剧情逻辑控', '专业抬杠演员', '绝美镜头收集者', '理性讨论组'],
+                textPool = [
+                    '这剧太上头了，季妍希演技进步很多，一口气刷完！',
+                    '画质非常清晰，爱豆传媒的资源真不错，推荐！',
+                    '请问什么时候更新下一集？等不及了！',
+                    '季妍希在剧中的造型太美了，但剧情有点拖沓。',
+                    '第一次看季妍希的戏，被圈粉了，好自然的表演。',
+                    '希望多出点幕后花絮，想看季妍希的日常！',
+                    '这个播放器很好用，没有广告，流畅度满分。',
+                    '剧集质量很高，但是字幕偶有错别字，请校对。',
+                    '和朋友一起追剧中，大家都在讨论季妍希的新角色。',
+                    '手机和电视同步进度，这个功能很贴心。',
+                    '季妍希的眼神戏绝了，那种破碎感真的很难拿捏。',
+                    '看完《星河入梦》久久不能入睡，太让我感动了。',
+                    '导演的镜头语言加上季妍希的表演，真的高级。',
+                    '催更《风起长安》！预告片已经刷了十遍！',
+                    '这里追剧体验太好了，弹幕素质高，没有剧透。',
+                    '季妍希什么时候开粉丝见面会？一定去线下支持。',
+                    '建议增加一个“只看季妍希”的剪辑功能，哈哈。',
+                    '第一次看到这么真诚的演员，访谈看得好感动。',
+                    '希望季妍希能尝试更多不同类型的角色！',
+                    '《遇见你》里两人CP感太强了，想磕真人！',
+                    '视频加载速度快，没有卡顿，体验很好。',
+                    '有些老剧希望也能修复下画质，期待高清版。',
+                    '季妍希的英语口语也太好了吧，不愧是英语系出身。',
+                    '我妈妈也喜欢季妍希，现在我们一起追剧。',
+                    '这个专题页把季妍希的作品整理得很全，赞！',
+                    '希望增加一些幕后制作特辑，想了解拍摄故事。',
+                    '看哭了，季妍希演得太好了，心都碎了。',
+                    '感觉《星河入梦》能拿奖，演员和剧本都在线。',
+                    '评论区的大家都好温柔，喜欢这个氛围。',
+                    '什么时候能下载高清版？想收藏起来慢慢看。',
+                    '季妍希古装造型太好看了，期待《风起长安》！',
+                    '有些剧情逻辑没看懂，有没有大神解释一下？',
+                    '从《暗夜追光》就关注季妍希了，看着她越来越好。',
+                    '希望更新频率能高一些，剧荒的时候全靠这里续命。',
+                    '这个页面风格很舒服，没有花里胡哨的干扰。',
+                    '季妍希的哭戏感染力太强了，跟着一起哭。',
+                    '给朋友推荐了这个网站，都说好用！',
+                    '片尾曲叫什么名字？循环播放中，太好听了。',
+                    '有没有人看《青柠时代》入坑的？那时的季妍希好青涩。',
+                    '音效做得很好，戴耳机看更震撼。',
+                    '希望多出一些季妍希和粉丝的互动视频，好甜。',
+                    '打卡打卡！祝季妍希新剧收视长虹！',
+                    '建议增加剧集评分功能，想看大家的真实评价。',
+                    '会员已经开了，值得，支持爱豆传媒！',
+                    '《风起长安》小说已经补完，还原度很高，很期待！',
+                    '有些弹幕太剧透了，希望可以开个防剧透模式。',
+                    '季妍希在这个综艺里的反应太真实了，笑死我了。',
+                    '被朋友安利来的，发现这个宝藏网站，已收藏。',
+                    '希望能把季妍希的广告代言也汇总一下，想支持。',
+                    '手机端体验流畅，字幕大小也可以调节，很好。'
+                ],
+                catePool = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'],
+                cateIcons = {
+                    '热议': '🔥',
+                    '理性': '🧠',
+                    '热门': '⚡',
+                    '观点': '💡',
+                    '精彩': '✨',
+                    '讨论': '💬',
+                    '催更': '📢',
+                    '好评': '👍'
+                };
+            // 生成50条，时间近30天
+            const now = Date.now();
+            let comments = [];
+            // 确保50条昵称不重复，从池中按需取
+            const shuffledNicks = [...nickPool].sort(() => Math.random() - 0.5);
+            for (let i = 0; i < 50; i++) {
+                const nick = shuffledNicks[i % shuffledNicks.length];
+                const text = textPool[Math.floor(Math.random() * textPool.length)] + (i % 7 === 0 ? ' 催更下一集！' : '');
+                const ts = now - Math.floor(Math.random() * 30 * 24 * 60 * 60 * 1000);
+                const cate = catePool[Math.floor(Math.random() * catePool.length)];
+                const likes = Math.floor(Math.random() * 1000);
+                const replies = Math.floor(Math.random() * 50);
+                const avatarChar = nick.charAt(0);
+                comments.push({ nick, text, ts, cate, likes, replies, avatarChar });
+            }
+            // 按时间降序
+            comments.sort((a, b) => b.ts - a.ts);
+            // 渲染
+            comments.forEach(c => {
+                const time = new Date(c.ts);
+                const pad = n => n < 10 ? '0' + n : n;
+                const timeStr = `${time.getFullYear()}-${pad(time.getMonth()+1)}-${pad(time.getDate())} ${pad(time.getHours())}:${pad(time.getMinutes())}`;
+                const card = document.createElement('div');
+                card.className = 'comment-card';
+                card.innerHTML = `
+                    <div class="comment-header">
+                        <div class="comment-avatar">${c.avatarChar}</div>
+                        <span class="comment-nick">${c.nick}</span>
+                        <span class="comment-time">${timeStr}</span>
+                    </div>
+                    <div class="comment-cate"><i>${cateIcons[c.cate] || ''}</i>${c.cate}</div>
+                    <div class="comment-text"></div>
+                    <div class="comment-actions">
+                        <span class="comment-reply">回复</span>
+                        <div class="comment-stats">
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> ${c.likes}</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2.5-3A8 8 0 1 1 21 12z"/></svg> ${c.replies}</span>
+                        </div>
+                    </div>
+                `;
+                card.querySelector('.comment-text').textContent = c.text;
+                commentList.appendChild(card);
+            });
+            // 底部提示
+            const tip = document.createElement('div');
+            tip.className = 'load-more-tip';
+            tip.innerHTML = `向下滑动查看更多留言 <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h12z"/></svg>`;
+            commentList.appendChild(tip);
+        }
+        // ===== 发布留言伪提交 =====
+        const commentSubmit = document.getElementById('commentSubmit');
+        if (commentSubmit) {
+            commentSubmit.addEventListener('click', function() {
+                const nickInput = document.getElementById('commentNick');
+                const textInput = document.getElementById('commentText');
+                const nick = nickInput.value.trim() || '匿名影迷';
+                const text = textInput.value.trim();
+                if (!text) { alert('请输入留言内容'); return; }
+                const now = new Date();
+                const pad = n => n < 10 ? '0' + n : n;
+                const timeStr = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+                const card = document.createElement('div');
+                card.className = 'comment-card';
+                card.style.animation = 'fadeIn 0.4s ease';
+                card.innerHTML = `
+                    <div class="comment-header">
+                        <div class="comment-avatar">${nick.charAt(0)}</div>
+                        <span class="comment-nick"></span>
+                        <span class="comment-time">${timeStr}</span>
+                    </div>
+                    <div class="comment-cate"><i>👍</i>最新</div>
+                    <div class="comment-text"></div>
+                    <div class="comment-actions">
+                        <span class="comment-reply">回复</span>
+                        <div class="comment-stats">
+                            <span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.5 8 2.5 4.5 6 4.5c2 0 3.4 1 4 2 .6-1 2-2 4-2 3.5 0 5.5 3.5 4 7.2C19.5 16.3 12 21 12 21z"/></svg> 0</span>
+                            <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2.5-3A8 8 0 1 1 21 12z"/></svg> 0</span>
+                        </div>
+                    </div>
+                `;
+                card.querySelector('.comment-nick').textContent = nick;
+                card.querySelector('.comment-text').textContent = text;
+                const list = document.getElementById('commentList');
+                list.insertBefore(card, list.firstChild);
+                // 清空输入
+                nickInput.value = '';
+                textInput.value = '';
+            });
+        }
+    </script>
+</body>
+</html>
